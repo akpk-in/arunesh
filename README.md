@@ -1,4 +1,4 @@
-# arunesh-website
+# arunesh
 
 Personal portfolio website of **Arunesh Payyakkal Kumaran, PMP®** — Project Engineer, project management and delivery for dry-docking, refit and EPC projects.
 
@@ -15,4 +15,4 @@ Open `index.html` in a browser. No build step.
 
 ## Publish with GitHub Pages
 
-Settings → Pages → Source: *Deploy from a branch* → `main` / root. The site will be served at `https://<user>.github.io/arunesh-website/`.
+Settings → Pages → Source: *Deploy from a branch* → `main` / root. The site will be served at `https://akpk-in.github.io/arunesh/`.
